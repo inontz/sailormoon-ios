@@ -1,0 +1,16 @@
+# Godot
+.godot/
+godot/
+*.translation
+*.export
+*.import
+
+# Personal config
+.config/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,27 @@
+; Sailor Moon: Moonlight Guardian
+; Godot 4.3 - iOS Game
+;
+
+[application]
+config/name="Sailor Moon: Moonlight Guardian"
+config/description="A Sailor Moon themed action game for iOS"
+run/main_scene="res://scenes/main_menu.tscn"
+config/icon="res://assets/app_icon.png"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+
+[display]
+window/size/viewport_width=480
+window/size/viewport_height=320
+window/size/mode=2
+window/size/aspect=1
+window/handheld/orientation=1
+
+[input]
+devices/pointing/emulate_touch_from_mouse=true
+
+[autoload]
+GameManager="*res://scripts/global/game_manager.gd"
+AudioManager="*res://scripts/global/audio_manager.gd"

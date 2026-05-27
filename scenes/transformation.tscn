@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bntd7h3c2pkw3"]
+
+[ext_resource type="Script" path="res://scripts/transformation.gd" id="1"]
+
+[node name="Transformation" type="Node2D"]
+script = ExtResource("1")
